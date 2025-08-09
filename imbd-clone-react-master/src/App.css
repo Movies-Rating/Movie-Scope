@@ -1,0 +1,298 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f1f1f;
+  padding: 1rem;
+}
+
+.navbar h1 {
+  cursor: pointer;
+  color: #c3ff00;
+}
+
+.navbar input, .navbar button {
+  padding: 0.5rem;
+  margin-left: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+  text-emphasis-color: white;
+}
+
+.card {
+  background: #2c2c2c;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.movie-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2rem;
+  background: #2b2b2b;
+}
+
+.movie-detail img {
+  max-width: 300px;
+  border-radius: 8px;
+}
+.footer {
+  background: #1a1a1a;
+  color: #aaa;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+.navbar .nav-link {
+  margin-left: 1rem;
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+.about {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+.card button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: red;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.card button:hover {
+  transform: scale(1.2);
+}
+.empty {
+  text-align: center;
+  padding: 2rem;
+  color: #aaa;
+}
+.cast-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+}
+
+.cast-card {
+  width: 120px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.cast-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.cast-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+}
+
+.cast-card {
+  width: 120px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.cast-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.trailer {
+  margin-top: 2rem;
+}
+
+.trailer iframe {
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+.review-section {
+  margin-top: 2rem;
+}
+
+.review-section textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-family: inherit;
+  background: #222;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.review-section button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #ffcc00;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.reviews ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.reviews li {
+  background: #1f1f1f;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+}
+
+.cast-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+
+.cast-card {
+  width: 120px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.cast-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+.form-page {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 1.5rem;
+  background: #1f1f1f;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.form-page input {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.form-page button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  background: #ffcc00;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.error {
+  color: #ff6666;
+  margin-bottom: 0.5rem;
+}
+.card {
+  position: relative;
+  background: #2c2c2c;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card h3 {
+  margin: 0;
+  padding: 0.5rem;
+  background: #1c1c1c;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.favorite-icon {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 1.6rem;
+  cursor: pointer;
+  z-index: 2;
+  color: red;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  padding: 6px;
+  line-height: 1;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+.favorite-icon:hover {
+  transform: scale(1.2);
+}
+
+.card h4 {
+  color: #fff;
+  margin: 0;
+  padding: 0.5rem;
+  font-size: 1rem;
+  background: #1c1c1c;
+}
+
